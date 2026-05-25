@@ -1,0 +1,12 @@
+namespace APBD_TASK_7.Models;
+
+public class Enrollment
+{
+    public int EnrollmentId { get; set; }
+    public int StudentId { get; set; }
+    public int CourseId { get; set; }
+    public DateOnly EnrolledAt { get; set; }
+    public string Status { get; set; } = null!;
+    public Student Student { get; set; } = null!;
+    public Course Course { get; set; } = null!;
+}
